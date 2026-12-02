@@ -1,5 +1,9 @@
 ## Неделя 3. Seq2seq и механизм внимания
 
+### Учебник
+
+- [Seq2seq: переводчик, который умеет смотреть на исходный текст](./lecture.md)
+
 ### Материалы
 - [Слайды лекции](./lecture_slides.pdf) ([Google Slides](https://docs.google.com/presentation/d/1IIsYCJF23xokGtL6O1KPxEPNJ1lDSZNz/edit?usp=sharing&ouid=114346045969351679204&rtpof=true&sd=true)).
 - **Видео на русском:** [лекция](https://disk.yandex.ru/i/rnbScV8x5QQY6Q), [семинар](https://disk.yandex.ru/i/q4Aew2gHn-BHGw).

@@ -1,5 +1,9 @@
 ## Неделя 8. Дообучение (PEFT и RLHF)
 
+### Учебник
+
+- [Дообучение: LoRA, PEFT и RLHF](./lecture.md)
+
 ### Материалы
 - [Слайды лекции](./lecture.pdf).
 - **Видео на русском:** [лекция](https://disk.yandex.ru/i/Axjf2u-hWDLAMw), [семинар](https://disk.yandex.ru/i/I_rAisZlK22FLA).

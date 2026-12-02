@@ -1,5 +1,9 @@
 ## Неделя 2. Языковые модели
 
+### Учебник
+
+- [Языковые модели: учим машину продолжать текст](./lecture.md)
+
 ### Материалы
 - [Слайды лекции](./lecture_lm.pdf) ([Google Slides](https://docs.google.com/presentation/d/16CTpXAYwIiVuv8nbe729C4_olGYwilhH/edit)).
 - **Видео на русском:** [лекция](https://disk.yandex.ru/i/E4NlokgRT6Ci6g), [семинар](https://disk.yandex.ru/i/mSewi0SUky5h6g).

@@ -1,5 +1,9 @@
 ## Неделя 5. Большие языковые модели (LLM)
 
+### Учебник
+
+- [Большие языковые модели: разбираем трансформер по слоям](./lecture.md)
+
 ### Материалы
 - [Слайды лекции](./lecture_llm.pdf) ([Google Slides](https://docs.google.com/presentation/d/1Gklql_r2DsArtx2GePqd0FX3bt75GMOj/edit?usp=sharing&ouid=114346045969351679204&rtpof=true&sd=true)).
 - **Видео на русском:** [лекция и практика](https://disk.yandex.ru/i/_7cKg_NyNBqnsg).

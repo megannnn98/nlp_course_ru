@@ -1,5 +1,9 @@
 ## Неделя 1. Векторные представления слов
 
+### Учебник
+
+- [Векторные представления слов: от текста до классификатора](./lecture.md) — связная практическая глава с формулами и примерами кода.
+
 ### Материалы
 - Слайды лекций: [эмбеддинги (Google Drive)](https://drive.google.com/file/d/1y2GKIKBzie7l8iycBO6gTKGiTTfJc4Dr/view) | [классификация (Google Drive)](https://drive.google.com/file/d/1f7vQGNRe1PQi6WnEdCZbtf_zmx6fF8g1/view).
 - **Видео на русском:** [лекция и семинар](https://disk.yandex.ru/i/mygl3L-gzgbUfA).
